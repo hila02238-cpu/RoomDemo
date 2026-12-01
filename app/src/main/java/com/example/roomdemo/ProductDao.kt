@@ -5,7 +5,7 @@ import androidx.room.Insert
 import androidx.room.Query
 
 @Dao
-interface ProductDAO {
+interface ProductDao {
     @Insert
     fun insertProduct(product: Product)
 

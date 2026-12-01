@@ -7,7 +7,7 @@ import androidx.room.RoomDatabase
 
 @Database(entities = [(Product::class)], version = 1, exportSchema = false)
 abstract class ProductRoomDatabase: RoomDatabase() {
-    abstract fun productDao(): ProductDAO
+    abstract fun productDao(): ProductDao
     companion object {
         private var INSTANCE: ProductRoomDatabase? = null
         fun getInstance(context: Context): ProductRoomDatabase {

@@ -12,6 +12,8 @@ lifecycleRuntimeKtx = "2.9.4"
 runtimeLivedata = "1.9.4"
 ksp = "2.1.10-1.0.31"
 benchmarkTraceprocessor = "1.5.0"
+ui = "1.13.0"
+material3 = "1.5.0"
 
 
 [libraries]
@@ -35,6 +37,8 @@ androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "roomRunt
 androidx-room-room-compiler = { module = "androidx.room:room-compiler", version.ref = "roomRuntime" }
 androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "roomRuntime" }
 androidx-benchmark-traceprocessor = { group = "androidx.benchmark", name = "benchmark-traceprocessor", version.ref = "benchmarkTraceprocessor" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui", version.ref = "ui" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
 
 
 [plugins]
